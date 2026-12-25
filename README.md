@@ -27,3 +27,8 @@ ml-algorithms-from-scratch/
 |  └── README.md
 |
 └── future_implementations/    
+```
+
+## Discription
+- [Clustering](./clustering) : This contains algorithms like [K_mean++](./clustering/k_mean++.ipynb) and [DBScan](./clustering/dbscan_learning.ipynb) to find similarities in un-labeled data.
+- [Feed-Forward neural network](./feed_forward_neural_network) : This is highly customizable general purpose feed forward neural network.
