@@ -15,8 +15,15 @@ ml-algorithms-from-scratch/
 │   ├── README.md
 │   ├── k_mean++.ipynb
 │   └── dbscan_learning.ipynb
+|
 ├── Feed-Forward neural network/
-│   ├── README.md
-│   ├── k_mean++.ipynb
-│   └── dbscan_learning.ipynb
+|  ├── main.py
+|  ├── demo_data/
+|  │   ├── california_housing_train.csv
+|  │   └── california_housing_test.csv
+|  ├── images/
+|  |   ├── Single Output Training
+|  |   └── Multi-Output Training
+|  └── README.md
+|
 └── future_implementations/    
