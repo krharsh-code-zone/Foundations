@@ -15,4 +15,8 @@ ml-algorithms-from-scratch/
 │   ├── README.md
 │   ├── k_mean++.ipynb
 │   └── dbscan_learning.ipynb
+├── Feed-Forward neural network/
+│   ├── README.md
+│   ├── k_mean++.ipynb
+│   └── dbscan_learning.ipynb
 └── future_implementations/    
