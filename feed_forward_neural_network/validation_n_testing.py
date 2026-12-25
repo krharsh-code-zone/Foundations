@@ -19,7 +19,7 @@ class Val_Testing:
     batch_size = self.fixed_batch_size
     val_loss = []
 
-    for v in range(0, 20, batch_size):
+    for v in range(0, len(self.x_test_suffled), batch_size):
 
       x = self.x_test_suffled[v : v + batch_size].T
       y = self.y_test_suffled[v : v + batch_size].T
