@@ -1,8 +1,8 @@
 # EDA
 from data_management import data_splitting
 x_train, y_train, x_test, y_test = data_splitting(
-    train_data_path= "D:/college/sem7/nn/demo_data/california_housing_train.csv",
-    test_data_path= "D:/college/sem7/nn/demo_data/california_housing_test.csv",
+    train_data_path= "demo_data/california_housing_train.csv",
+    test_data_path= "demo_data/california_housing_test.csv",
     no_of_target_per_example = 3,
 )
 
