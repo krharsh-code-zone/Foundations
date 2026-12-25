@@ -17,6 +17,7 @@ The project implements the core components of a neural network, including weight
   - Tanh
   - Sigmoid
   - Linear
+  - Softmax(not implemented yet)
 - Weight initialization methods:
   - He initialization
   - Xavier initialization
