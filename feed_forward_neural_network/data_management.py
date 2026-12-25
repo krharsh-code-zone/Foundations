@@ -55,6 +55,6 @@ def data_splitting(train_data_path, test_data_path, no_of_target_per_example):
 
 # if __name__ == "__main__":
 #     data_splitting(
-#         train_data_path= "D:/college/sem7/nn/demo_data/california_housing_train.csv",
-#         test_data_path= "D:/college/sem7/nn/demo_data/california_housing_test.csv",
+#         train_data_path= "demo_data/california_housing_train.csv",
+#         test_data_path= "demo_data/california_housing_test.csv",
 #     )
